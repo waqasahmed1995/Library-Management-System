@@ -1,0 +1,14 @@
+# Ignore compiled Java binaries
+bin/
+out/
+*.class
+
+# Ignore local runtime data files
+data/
+*.txt
+*.log
+
+# System files
+.DS_Store
+.idea/
+.vscode/
